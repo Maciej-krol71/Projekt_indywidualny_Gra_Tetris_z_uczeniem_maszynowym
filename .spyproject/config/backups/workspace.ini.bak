@@ -4,7 +4,7 @@ save_data_on_exit = True
 save_history = True
 save_non_project_files = False
 project_type = 'empty-project-type'
-recent_files = ['tetris_game.py', 'agent.py', 'helper.py', 'model.py']
+recent_files = ['tetris_game.py', 'DQN_agent.py', 'helper.py', 'main.py', 'genetic_agent.py']
 
 [main]
 version = 0.2.0
